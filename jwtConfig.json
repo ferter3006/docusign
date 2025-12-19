@@ -1,0 +1,6 @@
+{
+  "dsJWTClientId": "82be6ccd-ed9d-4f60-90c1-2a244b74a4d2",
+  "impersonatedUserGuid": "a7492191-d94b-42a2-ac64-01d9d984fc5d",
+  "privateKeyLocation":  "./private.key",
+  "dsOauthServer": "https://account-d.docusign.com"
+}
